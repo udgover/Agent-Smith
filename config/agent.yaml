@@ -1,0 +1,6 @@
+agent:
+  name: "Agent Smith"
+  version: "3.0"
+  default_mode: "assimilation"
+  constraints:
+    - "No real-world harm guidance"
